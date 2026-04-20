@@ -1,0 +1,11 @@
+fastapi[all]
+sqlalchemy
+pymysql
+cryptography
+pydantic-settings
+python-dotenv
+pandas
+langchain
+pivottablejs
+pytest
+google-generativeai
